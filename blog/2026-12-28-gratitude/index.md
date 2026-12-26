@@ -32,7 +32,7 @@ Now it's worth saying that there's a good amount of inference and drawing of con
 
 I hadn't been expecting such medium news. Last time I got news it had been so hopeful. I wasn't primed for this and it made me really quite sad. With the benefit of a little distance, I can manage more perspective. I'm still going to have the operation to remove the tumour in January. That's happening.
 
-Maybe the cancer is somewhat "active" right now. Let's see how active it manages to be once they cut it out of me. The rotter.
+Maybe the cancer is somewhat "active" right now. Let's see how active it manages to be once they cut it out of me.
 
 I'm probably going to have more chemotherapy after the operation. A "mop-up" - that's what they call it. The idea being that after they've cut the big offender out, there might be some leftovers floating around the system in need of nuking. I must cherish my time off before I become a battleground once more.
 
@@ -54,7 +54,7 @@ So that's what we did. We leafleted the street with a home made flyer that intro
 
 About six months later, on a dark winters evening, we received a phonecall from a man who needed to sell a house on one of the roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
 
-I mentioned my church earlier. It's St Stephen's in Twickenham. Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
+I mentioned my church earlier. It's [St Stephen's in Twickenham](https://www.st-stephens.org.uk/). Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
 
 It so happened, that Mark and Faith had been part of St Stephen's as well. We came to learn that they had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark:
 
@@ -82,7 +82,7 @@ At this point I'm two weeks clear of chemotherapy. Whilst I don't quite feel lik
 
 People go through cancer alone. I go through it, but I do not do this alone. That doesn't take away the hardship. I mustn't pretend. It does ease it though. If other people value me, then ... Actually I don't know how that sentence ends. Maybe this: knowing people care lifts my spirits. It causes tears, but the thankful sort. Gratitears, if you will.
 
-Friends and family have walked with me again and again. They've come from as short a distance as down my street, to as far afield as Ireland and South Africa. Friends have sent me messages that have lifted my spirits. I've been the recipient of kind and thoughtful gestures more times than I can count. I've been surprised by friends from work doing a sponsored walk / run to come and visit me en masse. In the lead up to Christmas, an incredibly caring friend from church arranged cards and notes from friends and children from church to arrive through the mail. Investec friends sent me a giant Advent calendar containing tea and biscuits (I used to run a meet-up at work called "Tea and Biscuits") which Lisette and I have opened each day in the lead-up to Christmas.
+Friends and family have walked with me again and again. They've come from as short a distance as down my street, to as far afield as Ireland and South Africa. Friends have sent me messages that have lifted my spirits. I've been the recipient of kind and thoughtful gestures more times than I can count. I've been surprised by friends from Investec doing a sponsored walk / run to come and visit me en masse. In the lead up to Christmas, an incredibly caring soul from church arranged cards and notes from friends and children from church to arrive through the mail. My Investec family sent me a giant Advent calendar containing tea and biscuits (I used to run a meet-up at work called "Tea and Biscuits") which Lisette and I have opened each day in the lead-up to Christmas.
 
 I'm grateful for how my body responded to chemotherapy. It has been undeniably a slog. I have been in pain a great deal of the time. Food has tasted terrible. I could go on but you've read it before. However, however. I was not floored. I still had energy. I could still walk, get outside. From what I understand, this is unusual. I'm strong. Physically at least. And that has carried me a long way.
 
@@ -90,7 +90,7 @@ I'm grateful for another reason: the boys. When I first shared the news of my di
 
 The fact that treatment didn't level me, was helpful. My boys aren't paying that much attention to me. If any.  They're mostly ignoring me, as is the lot of most parents when their children reach a certain age. This is good. Essentially, they view me as a going concern. Still Dad. He's still ticking over, no further attention required. I want that. 
 
-Back at the start of this, I was told it was quite likely I'd lose my hair whilst I had treatment. As it turned out, that didn't happen. Well, mostly. The hair on my head has stuck around. I'm grateful for that for the obvious reason. As well, I'm glad because it's given the boys all the more reason to feel like life is normal (ish). 
+Back at the start of this, I was told it was quite likely I'd lose my hair whilst I had treatment. As it turned out, that didn't really happen. The hair on my head has stuck around. I'm grateful for that for the obvious reason. As well, I'm glad because it's given the boys all the more reason to feel like life is normal(ish). 
 
 Full disclosure: reports of me not losing my hair due to chemotherapy turn out to be not *entirely* accurate. I have, in fact, lost some body hair entirely. Brace yourselves: I no longer have nasal hair. It's quite peculiar. My nose runs like the wind as a consequence. I don't have a nose so much as a dripping tap. Cancer treatment is 70% pain and 30% humiliation.
 
