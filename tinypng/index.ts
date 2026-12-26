@@ -1,6 +1,12 @@
 import fs from 'fs';
 import path from 'path';
 import tinify from 'tinify';
+import { imageSize } from 'image-size';
+
+// Body images are scaled down to fit inside this box, which gives
+// 800px wide landscape images and (for 9:16 photos) 400px wide portrait ones.
+const maxBodyImageWidth = 800;
+const maxBodyImageHeight = 711;
 
 function setUpTinify() {
   if (!process.env.TINIFY_KEY) {
@@ -27,6 +33,20 @@ async function getBlogDirsOrderedDescending() {
   return blogDirs;
 }
 
+function fitsInBodyImageBox(imageFilePath: string) {
+  const { width, height, orientation } = imageSize(
+    fs.readFileSync(imageFilePath),
+  );
+  // EXIF orientations 5-8 mean the image is displayed rotated by 90 degrees
+  const isRotated = orientation !== undefined && orientation >= 5;
+  const displayWidth = isRotated ? height : width;
+  const displayHeight = isRotated ? width : height;
+
+  return (
+    displayWidth <= maxBodyImageWidth && displayHeight <= maxBodyImageHeight
+  );
+}
+
 function getImageFilesFromDirectory(dir: string) {
   return fs
     .readdirSync(path.resolve(docusaurusDirectory, 'blog', dir))
@@ -43,6 +63,7 @@ function getImageFilesFromDirectory(dir: string) {
 
 async function processImageFiles(imageFiles: string[]) {
   let processed = 0;
+  let skipped = 0;
   let totalOriginalSizeKb = 0n;
   let totalNewSizeKb = 0n;
   let failed: string[] = [];
@@ -60,6 +81,17 @@ async function processImageFiles(imageFiles: string[]) {
         imageFilePath.lastIndexOf('.') + 1,
       );
 
+      const isTitleImage = imageFilePath.includes('/title-image.');
+      const alreadyFits = !isTitleImage && fitsInBodyImageBox(imageFilePath);
+
+      if (alreadyFits && originalImageFileExtension === 'webp') {
+        // already resized and converted; processing again would only degrade it
+        console.log(`⏭️  Skipped - already webp and within ${maxBodyImageWidth}x${maxBodyImageHeight} (${++skipped} skipped)
+
+----------------------`);
+        continue;
+      }
+
       const originalStats = await fs.promises.stat(imageFilePath, {
         bigint: true,
       });
@@ -67,7 +99,7 @@ async function processImageFiles(imageFiles: string[]) {
 
       const source = tinify.fromFile(imageFilePath);
 
-      const converted = imageFilePath.includes('/title-image.')
+      const converted = isTitleImage
         ? source
             .resize({
               method: 'fit',
@@ -77,7 +109,14 @@ async function processImageFiles(imageFiles: string[]) {
             // .convert({
             //   type: ['image/png'], // title images are always png because social media sharing doesn't support webp well enough
             // })
-        : source.convert({
+        : (alreadyFits
+            ? source // small enough already; resizing could only scale it up
+            : source.resize({
+                method: 'fit',
+                width: maxBodyImageWidth,
+                height: maxBodyImageHeight,
+              })
+          ).convert({
             type: ['image/webp', 'image/png'],
           });
       const convertedExtension = await converted.result().extension();
@@ -110,7 +149,7 @@ async function processImageFiles(imageFiles: string[]) {
         2,
       )}% reduction
 
-✅ Processed! (${++processed} of ${imageFiles.length})
+✅ Processed! (${++processed} of ${imageFiles.length - skipped})
 
 ----------------------`);
     } catch (e) {
@@ -121,7 +160,7 @@ async function processImageFiles(imageFiles: string[]) {
 
   console.log(`
 ************************************************
-* Total savings for ${imageFiles.length} images 
+* Total savings for ${processed} images (${skipped} skipped)
 - 🔴 ${totalOriginalSizeKb}kb
 - 🟢 ${totalNewSizeKb}kb
 - 🔽 ${calculatePercentageReduction({
