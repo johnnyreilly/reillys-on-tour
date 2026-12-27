@@ -50,9 +50,9 @@ When it came to moving, we didn't want to move away. Our community was here. Our
 
 It turned out that was a big ask. After about six months of searching, we hadn't really found anything. Lisette had spotted a couple of roads near us that she liked, upon which no houses ever seemed to come up for sale. Lisette had an idea. Why not leaflet the street? If nothing else it would fill another lockdown afternoon. (At this point in lockdown, the novelty of Joe Wicks COVID-19 workouts had worn thin.) 
 
-So that's what we did. We leafleted the street with a home made flyer that introduced us and said "if you're moving, maybe give us a call?"
+So that's what we did. We leafleted the streets with a flyers Lisette had made, that introduced us and said "if you're moving, maybe give us a call?"
 
-About six months later, on a dark winters evening, we received a phonecall from a man who needed to sell a house on one of the roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
+About six months later, on a dark winters evening, we received a phonecall. It was a man who needed to sell a house on one of those roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
 
 I mentioned my church earlier. It's [St Stephen's in Twickenham](https://www.st-stephens.org.uk/). Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
 
