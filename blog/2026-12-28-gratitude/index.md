@@ -56,7 +56,7 @@ About six months later, on a dark winters evening, we received a phonecall from 
 
 I mentioned my church earlier. It's [St Stephen's in Twickenham](https://www.st-stephens.org.uk/). Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
 
-It so happened, that Mark and Faith had been part of St Stephen's as well. We came to learn that they had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark from the 26th of September 1971:
+We came to learn that Mark and Faith had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark from the 26th of September 1971:
 
 ![Mark's signature on the wall dated 26/9/71](./mark-wrote-on-the-wall.webp)
 
@@ -64,9 +64,9 @@ I believe that there were higher offers on the house than Lisette's and mine. Pr
 
 Why have I told you all this? I think because I've found myself spending more time in my home than I'd ever expected to, post COVID. I'm mostly just here, and so I think about here more than I otherwise might.  There is another reason. I've found myself reflecting that this house has been full of love for many years. Before we even arrived. 
 
-One day we found a card on top of a cupboard. It was addressed to Mark, from Faith. It was a loving message sent from a wife to a husband. By the looks of it, it had been written many years ago.
+Soon after moving in, we found a card nestled on top of a cupboard. It was addressed to Mark, from Faith. It was a loving message sent from a wife to a husband. By the looks of it, it had been written many years ago.
 
-I never knew Faith, but it's clear she loved her husband. And I have felt love and support from my wife, Lisette, throughout this difficult time. When we married we promised "in sickness and in health". It was not something I dwelt upon at the time. Because I was never going to be ill. Obviously. 
+I never knew Faith, but it's clear she loved her husband. In turn, I have felt love and support from my wife, Lisette, throughout this difficult time. When we married we promised "in sickness and in health". It was not something I dwelt upon at the time. Because I was never going to be ill. Obviously. 
 
 Lisette has certainly honoured her vows. I am blessed. Very blessed. Not everyone has a Lisette. I'm so fortunate that I do. This would be much harder without her.
 
@@ -98,13 +98,15 @@ I shared my lack of nasal hair with Lisette. She responded with something to the
 
 This all might sound like happiness in managed expectations, and maybe it is. There is nothing wrong with that. I'm glad to still be here, as tough as it is at times.
 
-This Christmas Day I went to a service at St Stephen's for the first time since I got my diagnosis. I'm still being careful; I sat at the back, in the corner. I didn't hug anyone. But I saw friends. I spoke to people. I waved at people. It was brief, but it was something. Something good, to quote the Utah Saints. 
+## Now and next
+
+This Christmas Day I went to a service at St Stephen's. It was the first time since I got my diagnosis. I'm still being careful; I sat at the back, in the corner. I didn't hug anyone. But I saw friends. I spoke to people. I waved at people. It was brief, but it was something. Something good, to quote the Utah Saints. 
 
 On Christmas Day we went to my sister's house and spent the day with her family, my own and my parents. We ate food. (I enclose a picture of the Leaning Tower of Croquembouche below. We ate it before the inevitable could happen.) We had a fire outside. It was great. It was a reminder of happiness. 
 
 ![a Croquembouche that is listing to the side much like the Leaning Tower of Pisa](./leaning-tower-of-croquembouche.webp)
 
-I've come to the conclusion that a life well lived is about connection.  Connection to family. Connection to friends. Connection to God. Connection to nature. Connection to the wonderful world we live in. The support we give to each other matters; we need one another. 
+I've come to the conclusion that a life well lived is about connection.  Connection to family. Connection to friends and neighbours. Connection to God. Connection to nature. Connection to the wonderful world we live in. The support we give to each other matters; we need one another. 
 
 If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe we had a chat. Maybe you drove me to hospital. You did something for me. You didn't have to. Whatever it was, I'm grateful. Thank you.
 
