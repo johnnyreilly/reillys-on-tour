@@ -36,7 +36,7 @@ Maybe the cancer is somewhat "active" right now. Let's see how active it manages
 
 I'm probably going to have more chemotherapy after the operation. A "mop-up" - that's what they call it. The idea being that after they've got the big offender out, there might be some leftovers floating around the system in need of nuking. I must cherish my time off before I become a battleground once more.
 
-I don't know about you, but this Christmas and New Year I'm looking forward to tasting things again, and having the skin on my hands and feet cease to split open and bleed at a moments notice. Simple pleasures.
+I don't know about you, but this Christmas and New Year I've been looking forward to tasting things again, and having the skin on my hands and feet cease to split open and bleed at a moments notice. Simple pleasures.
 
 ## Our House
 
