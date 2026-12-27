@@ -8,7 +8,7 @@ hide_table_of_contents: false
 slug: gratitude
 ---
 
-It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote, I was not cheery. It's been hard. Treatment is tough. I'm happy to say I'm doing a little better now. I have ceased chemotherapy. Not so much for the fun "it is finished!" reason. Alas not. No, I'm currently in the run up to my next operation. 
+It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote, I was not cheery. Treatment is tough. I'm happy to say I'm doing a little better now. I have ceased chemotherapy. Not so much for the fun "it is finished!" reason. Alas not. No, I'm currently in the run up to my next operation. 
 
 ![An image from a poster for A Matter of Life and Death showing Peter and June looking noble with the title of the post written beneath](./title-image.jpg)
 
