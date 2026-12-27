@@ -8,7 +8,7 @@ hide_table_of_contents: false
 slug: gratitude
 ---
 
-When I last wrote, I was not cheery. It's been hard. Treatment is tough. I'm happy to say I'm doing a little better now. I have ceased chemotherapy. Not so much for the fun "it is finished!" reason. Alas not. No, I'm currently in the run up to my next operation. 
+It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote, I was not cheery. It's been hard. Treatment is tough. I'm happy to say I'm doing a little better now. I have ceased chemotherapy. Not so much for the fun "it is finished!" reason. Alas not. No, I'm currently in the run up to my next operation. 
 
 ![An image from a poster for A Matter of Life and Death showing Peter and June looking noble with the title of the post written beneath](./title-image.jpg)
 
@@ -111,6 +111,8 @@ I've come to the conclusion that a life well lived is about connection.  Connect
 If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe we had a chat. Maybe you drove me to hospital. You did something for me. You didn't have to. Whatever it was, I'm grateful. Thank you.
 
 These are the things that have made a difference to me, and to my family. These are the things that demonstrate that the world we live in is full of good and kind people. That is you, by the way. Please see yourself in this description. I've been shown that life is worthwhile, even when it isn't easy. 
+
+Based on what I was told in May, untreated this could be my last Christmas. There are no guarantees, but it feels likely I've got another Christmas in me. God willing, many more.
 
 I'm nervous for what the next year holds. At least one operation. Probably more chemotherapy. Hopefully that's it - but I won't know until I get there. Come what may, I know I will be loved and supported. That is special.
 
