@@ -18,7 +18,7 @@ You may remember that when I got my original diagnosis, they found two tumours; 
 
 They cut the lung tumour out in summer. They're now preparing to have at the other guy. I'm not looking forward to it, but I do want to get well, if I can. So that is my path. 
 
-The diagnosis was like discovering there were two bombs, primed and counting down to detonation inside of me. In July they defused one. In January, I hope they'll defuse the other. That would be tremendous.
+The diagnosis was like discovering there were two bombs, primed and counting down to detonation inside of me. In July they defused one. In January, I hope they'll defuse the other. 
 
 The doctors like patients to have at least four weeks break from chemotherapy before an operation. It gives the body a chance to recuperate before they break out the scalpels. In the meantime, I can contemplate a Wednesday where I get to keep my sense of taste and not be jabbed with pointy things. Huzzah!
 
@@ -34,7 +34,7 @@ I hadn't been expecting such medium news. Last time I got news it had been so ho
 
 Maybe the cancer is somewhat "active" right now. Let's see how active it manages to be once they cut it out of me.
 
-I'm probably going to have more chemotherapy after the operation. A "mop-up" - that's what they call it. The idea being that after they've cut the big offender out, there might be some leftovers floating around the system in need of nuking. I must cherish my time off before I become a battleground once more.
+I'm probably going to have more chemotherapy after the operation. A "mop-up" - that's what they call it. The idea being that after they've got the big offender out, there might be some leftovers floating around the system in need of nuking. I must cherish my time off before I become a battleground once more.
 
 I don't know about you, but this Christmas and New Year I'm looking forward to tasting things again, and having the skin on my hands and feet cease to split open and bleed at a moments notice. Simple pleasures.
 
@@ -56,11 +56,11 @@ About six months later, on a dark winters evening, we received a phonecall from 
 
 I mentioned my church earlier. It's [St Stephen's in Twickenham](https://www.st-stephens.org.uk/). Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
 
-It so happened, that Mark and Faith had been part of St Stephen's as well. We came to learn that they had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark:
+It so happened, that Mark and Faith had been part of St Stephen's as well. We came to learn that they had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark from the 26th of September 1971:
 
 ![Mark's signature on the wall dated 26/9/71](./mark-wrote-on-the-wall.webp)
 
-I believe that there were higher offers on the house than Lisette's and mine. Professional property developers were in the mix. But Mark and Faith's sons liked the idea of their home remaining a family home. Our family reminded them of theirs; two parents and boys, part of St Stephen's. So they turned down the professional developers and the home that had been theirs became ours. This was our good fortune.
+I believe that there were higher offers on the house than Lisette's and mine. Professional property developers were in the mix. However, Mark and Faith's sons liked the idea of their home remaining a family home. Our family reminded them of theirs; two parents and boys, part of St Stephen's. So they turned down the professional developers and the home that had been theirs became ours. This was our good fortune.
 
 Why have I told you all this? I think because I've found myself spending more time in my home than I'd ever expected to, post COVID. I'm mostly just here, and so I think about here more than I otherwise might.  There is another reason. I've found myself reflecting that this house has been full of love for many years. Before we even arrived. 
 
@@ -74,13 +74,13 @@ My wife has filled this house with love and reassurance. It is her gift. Our hom
 
 More than that though, the happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, they still the first thing they do when they wake, is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me. That's unrelated to me being ill. If anything it's me being a lesser parent than Lisette. Or certainly one that's pretty uninterested in gifts.
 
-Lisette is amazing. I'm grateful, so grateful, to her and for her. She is the one that takes our house and makes it a home. 
+Lisette is amazing. I'm grateful, so grateful, to her and for her. She takes our house and makes it a home. 
 
 ## Thank you 
 
 At this point I'm two weeks clear of chemotherapy. Whilst I don't quite feel like me, I feel more like me than I did. There's a little more cheerfulness within in me than when I wrote last. Some better perspective. So let me acknowledge my blessings.
 
-People go through cancer alone. I go through it, but I do not do this alone. That doesn't take away the hardship. I mustn't pretend. It does ease it though. If other people value me, then ... Actually I don't know how that sentence ends. Maybe this: knowing people care lifts my spirits. It causes tears, but the thankful sort. Gratitears, if you will.
+People go through cancer alone. I go through it, but I do not do this alone. That doesn't take away the hardship. I shan't pretend. It does ease it though. If other people value me, then ... Actually I don't know how that sentence ends. Maybe this: knowing people care lifts my spirits. It causes tears, but the thankful sort. Gratitears, if you will.
 
 Friends and family have walked with me again and again. They've come from as short a distance as down my street, to as far afield as Ireland and South Africa. Friends have sent me messages that have lifted my spirits. I've been the recipient of kind and thoughtful gestures more times than I can count. I've been surprised by friends from Investec doing a sponsored walk / run to come and visit me en masse. In the lead up to Christmas, an incredibly caring soul from church arranged cards and notes from friends and children from church to arrive through the mail. My Investec family sent me a giant Advent calendar containing tea and biscuits (I used to run a meet-up at work called "Tea and Biscuits") which Lisette and I have opened each day in the lead-up to Christmas.
 
@@ -104,11 +104,11 @@ On Christmas Day we went to my sister's house and spent the day with her family,
 
 ![a Croquembouche that is listing to the side much like the Leaning Tower of Pisa](./leaning-tower-of-croquembouche.webp)
 
-Life is improved by people. Connection to the friends and family around us can be what gets us from sadness to happiness. Support for each other matters; we need one another. 
+I've come to the conclusion that a life well lived is about connection.  Connection to family. Connection to friends. Connection to God. Connection to nature. Connection to the wonderful world we live in. The support we give to each other matters; we need one another. 
 
-If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe you drove me to hospital. You did something for me. You didn't have to. Whatever it was, I'm grateful. Thank you.
+If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe we had a chat. Maybe you drove me to hospital. You did something for me. You didn't have to. Whatever it was, I'm grateful. Thank you.
 
-These are the things that have made a difference to me, and to my family. These are the things that demonstrate that you are good and kind people. These are the things that remind us that life is worthwhile, even when it isn't easy. 
+These are the things that have made a difference to me, and to my family. These are the things that demonstrate that the world we live in is full of good and kind people. That is you, by the way. Please see yourself in this description. I've been shown that life is worthwhile, even when it isn't easy. 
 
 I'm nervous for what the next year holds. At least one operation. Probably more chemotherapy. Hopefully that's it - but I won't know until I get there. Come what may, I know I will be loved and supported. That is special.
 
