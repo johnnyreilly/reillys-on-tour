@@ -12,7 +12,7 @@ It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote,
 
 ![An image from a poster for A Matter of Life and Death showing Peter and June looking noble with the title of the post written beneath](./title-image.jpg)
 
-{/*truncate*/}
+{/* truncate */}
 
 You may remember that when I got my original diagnosis, they found two tumours; a smaller one in my right lung and a larger one (believed to be the "primary") in my sigmoid colon.
 
