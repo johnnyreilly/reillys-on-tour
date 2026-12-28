@@ -78,7 +78,7 @@ Lisette is amazing. I'm grateful, so grateful, to her and for her. She takes our
 
 ## Thank you 
 
-At this point I'm two weeks clear of chemotherapy. Whilst I don't quite feel like me, I feel more like me than I did. There's a little more cheerfulness within in me than when I wrote last. Some better perspective. So let me acknowledge my blessings.
+At this point I'm two weeks clear of chemotherapy. Whilst I don't quite feel like me, I feel more like me than I did. There's a little more cheerfulness within me than when I wrote last. Some better perspective. So let me acknowledge my blessings.
 
 People go through cancer alone. I go through it, but I do not do this alone. That doesn't take away the hardship. I shan't pretend. It does ease it though. If other people value me, then ... Actually I don't know how that sentence ends. Maybe this: knowing people care lifts my spirits. It causes tears, but the thankful sort. Gratitears, if you will.
 
