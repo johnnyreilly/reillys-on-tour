@@ -112,7 +112,7 @@ If you're reading this, you've probably supported me in some way this year. Mayb
 
 These are the things that have made a difference to me, and to my family. These are the things that demonstrate that the world we live in is full of good and kind people. That is you, by the way. Please see yourself in this description. I've been shown that life is worthwhile, even when it isn't easy. 
 
-Based on what I was told in May, untreated this could be my last Christmas. There are no guarantees, but it feels likely I've got another Christmas in me. God willing, many more.
+Based on what I was told in May, untreated this could have been my last Christmas. There are no guarantees, but it feels likely I've got another Christmas in me. God willing, many more.
 
 I'm nervous for what the next year holds. At least one operation. Probably more chemotherapy. Hopefully that's it - but I won't know until I get there. Come what may, I know I will be loved and supported. That is special.
 
