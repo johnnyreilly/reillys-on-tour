@@ -46,7 +46,7 @@ How we came to live here is notable. Well, I think it is. Before that, we'd live
 
 In the time that Lisette and I have lived in Twickenham, about twenty years, it has grown more and more expensive. We were first brought here by an estate agent from Richmond saying it was "cheaper over the other side of the river". And so it was. Back in 2005 Lisette and I were able to buy a flat and it was somewhat affordable. Since that time prices have gone up and up. Twickenham isn't cheap anymore, alas.
 
-When it came to moving, we didn't want to move away. Our community was here. Our church was here. Many of our friends were here. I walk around the river each morning and see the sunrise. We didn't want to go. So we set about searching for somewhere in Twickenham that was bigger than our old cottage, that we could also afford.
+When it came to moving, we didn't want to move away. So we set about searching for somewhere in Twickenham that was bigger than our old cottage, that we could also afford.
 
 It turned out that was a big ask. After about six months of searching, we hadn't really found anything. Lisette had spotted a couple of roads near us that she liked, upon which no houses ever seemed to come up for sale. Lisette had an idea. Why not leaflet the street? If nothing else it would fill another lockdown afternoon. (At this point in lockdown, the novelty of Joe Wicks COVID-19 workouts had worn thin.) 
 
@@ -72,7 +72,7 @@ Lisette has certainly honoured her vows. I am blessed. Very blessed. Not everyon
 
 My wife has filled this house with love and reassurance. It is her gift. Our home is going through a lot, but it is a happy house. My boys know that I have not been well. But they have not focussed on it. In part, because I seem okay. Mostly, not always. But I'm still Dad. I still go for walks. I still watch YouTube with James. I still cook pasta for Ben when he's done kayaking. 
 
-More than that though, the happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, they still the first thing they do when they wake, is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me. That's unrelated to me being ill. If anything it's me being a lesser parent than Lisette. Or certainly one that's pretty uninterested in gifts.
+More than that though, the happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, they still the first thing they do when they wake, is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me.
 
 Lisette is amazing. I'm grateful, so grateful, to her and for her. She takes our house and makes it a home. 
 
