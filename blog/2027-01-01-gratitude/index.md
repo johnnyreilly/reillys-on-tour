@@ -48,13 +48,13 @@ When it came to moving, we didn't want to move away. So we set about searching f
 
 It turned out that was a big ask. After about six months of searching, we hadn't really found anything. Lisette had spotted a couple of roads near us that she liked, upon which no houses ever seemed to come up for sale. Lisette had an idea. Why not leaflet the street? If nothing else it would fill another lockdown afternoon. (At this point in lockdown, the novelty of Joe Wicks COVID-19 workouts had worn thin.) 
 
-So that's what we did. We leafleted the streets with a flyers Lisette had made, that introduced us and said "if you're moving, maybe give us a call?"
+So that's what we did. We leafleted the streets with flyers Lisette had made, that introduced us and said "if you're moving, maybe give us a call?"
 
-About six months later, on a dark winters evening, we received a phonecall. It was a man who needed to sell a house on one of those roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
+About six months later, on a dark winter's evening, we received a phonecall. It was a man who needed to sell a house on one of those roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
 
 I mentioned my church earlier. It's [St Stephen's in Twickenham](https://www.st-stephens.org.uk/). Lisette and I were married there in 2006, and have been a part of it since first coming to the area.
 
-We came to learn that Mark and Faith had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boy's bedroom we found this inscription on the wall by Mark from the 26th of September 1971:
+We came to learn that Mark and Faith had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. When we stripped the wallpaper in the boys' bedroom we found this inscription on the wall by Mark from the 26th of September 1971:
 
 ![Mark's signature on the wall dated 26/9/71](./mark-wrote-on-the-wall.webp)
 
@@ -70,7 +70,7 @@ Lisette has certainly honoured her vows. I am blessed. Very blessed. Not everyon
 
 My wife has filled this house with love and reassurance. It is her gift. Our home is going through a lot, but it is a happy house. My boys know that I have not been well. But they have not focussed on it. In part, because I seem okay. Mostly, not always. But I'm still Dad. I still go for walks. I still watch YouTube with James. I still cook pasta for Ben when he's done kayaking. 
 
-More than that though, the happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, they still the first thing they do when they wake, is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me.
+More than that though, the happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, the first thing they do when they wake is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me.
 
 Lisette is amazing. I'm grateful, so grateful, to her and for her. She takes our house and makes it a home. 
 
@@ -86,7 +86,7 @@ I'm grateful for how my body responded to chemotherapy. It has been undeniably a
 
 I'm grateful for another reason: the boys. When I first shared the news of my diagnosis, Ben and James were understandably very worried. We had to tell them, as my treatment was not something that could be ignored. But I didn't, and don't, want it to affect their lives more than necessary. I might have to swim through sewage. That needn't be their story, even if it is mine. 
 
-The fact that treatment didn't level me, was helpful. My boys aren't paying that much attention to me. If any.  They're mostly ignoring me, as is the lot of most parents when their children reach a certain age. This is good. Essentially, they view me as a going concern. Still Dad. He's still ticking over, no further attention required. I want that. 
+The fact that treatment didn't level me was helpful. My boys aren't paying that much attention to me. If any.  They're mostly ignoring me, as is the lot of most parents when their children reach a certain age. This is good. Essentially, they view me as a going concern. Still Dad. He's still ticking over, no further attention required. I want that. 
 
 Back at the start of this, I was told it was quite likely I'd lose my hair whilst I had treatment. As it turned out, that didn't really happen. The hair on my head has stuck around. I'm grateful for that for the obvious reason. As well, I'm glad because it's given the boys all the more reason to feel like life is normal(ish). 
 
