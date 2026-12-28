@@ -16,8 +16,6 @@ It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote,
 
 You may remember that when I got my original diagnosis, they found two tumours; a smaller one in my right lung and a larger one (believed to be the "primary") in my sigmoid colon.
 
-They cut the lung tumour out in summer. They're now preparing to have at the other guy. I'm not looking forward to it, but I do want to get well, if I can. So that is my path. 
-
 The diagnosis was like discovering there were two bombs, primed and counting down to detonation inside of me. In July they defused one. In January, I hope they'll defuse the other. 
 
 The doctors like patients to have at least four weeks break from chemotherapy before an operation. It gives the body a chance to recuperate before they break out the scalpels. In the meantime, I can contemplate a Wednesday where I get to keep my sense of taste and not be jabbed with pointy things. Huzzah!
