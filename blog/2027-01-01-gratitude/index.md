@@ -100,9 +100,9 @@ This all might sound like happiness in managed expectations, and maybe it is. Th
 
 ## Now and next
 
-This Christmas Day I went to a service at St Stephen's. It was the first time since I got my diagnosis. I'm still being careful; I sat at the back, in the corner. I didn't hug anyone. But I saw friends. I spoke to people. I waved at people. It was brief, but it was something. Something good, to quote the Utah Saints. 
+This Christmas Day I went to a service at St Stephen's. It was the first time since I got my diagnosis. I'm still being careful; I sat at the back, in the corner. I didn't hug anyone. But I saw friends. I spoke to people. I waved at people. We sang carols and felt jolly and Christmassy. We had our annual picture taken in front of the giant Christmas tree. This time was brief, but it was special.
 
-On Christmas Day we went to my sister's house and spent the day with her family, my own and my parents. We ate food. (I enclose a picture of the Leaning Tower of Croquembouche below. We ate it before the inevitable could happen.) We had a fire outside. It was great. It was a reminder of happiness. 
+Afterwards we went to my sister's house and spent the day with her family, my own and my parents. We ate food. (I enclose a picture of the Leaning Tower of Croquembouche below. We ate it before the inevitable could happen.) We had a fire outside. It was great. It was a reminder of happiness. 
 
 ![a Croquembouche that is listing to the side much like the Leaning Tower of Pisa](./leaning-tower-of-croquembouche.webp)
 
