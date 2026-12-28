@@ -22,7 +22,7 @@ The doctors like patients to have at least four weeks break from chemotherapy be
 
 ## News
 
-I recently had scans to see how the treatment was going. A CT scan and a PET-CT scan as before. Let me skip to the crap part. The news wasn't as promising as last time. It wasn't terrible, but neither was it super cheerful either.
+I recently had scans to see how the treatment was going. A CT scan and a PET-CT scan as before. Let me skip to the crap part. The news wasn't as promising as last time.
 
 First the good bit: there was no sign the cancer had spread. Good. The less jolly news was that when they'd seen me in July (after my first 6 rounds of chemotherapy) the tumour in my colon was about 3cm. It was measuring 4cm in the latest scan.
 
