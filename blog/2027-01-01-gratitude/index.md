@@ -62,7 +62,7 @@ I never knew Faith, but it's clear she loved her husband. In turn, I have felt l
 
 Lisette has certainly honoured her vows. I am blessed. Very blessed. Not everyone has a Lisette. I'm so fortunate that I do. This would be much harder without her.
 
-My wife has filled this house with love and reassurance. It is her gift. Our home is going through a lot, but it is a happy house. The happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, the first thing they do when they wake is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys, not me.
+My wife has filled this house with love and reassurance. It is her gift. Our home is going through a lot, but it is a happy house. The happiness and contentment comes down to Lisette being the certainty in the home. My boys are now twelve and fourteen. Old as they are, the first thing they do when they wake is go in to see Lisette. She still reads to James in the morning. She makes sure Benjamin has his lunch and arranges what he needs for the day. It's Lisette getting birthday and Christmas presents for the boys. It is Lisette reminding me of all the good things that have happened when I find myself drifting into self-pity, and failing to notice that which is worth celebrating.
 
 Lisette is amazing. I'm grateful, so grateful, to her and for her. She takes our house and makes it a home. 
 
