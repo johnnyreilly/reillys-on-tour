@@ -48,17 +48,17 @@ It turned out that was a big ask. After about six months of searching, we hadn't
 
 So that's what we did. We leafleted the streets with flyers Lisette had made, that introduced us and said "if you're moving, maybe give us a call?"
 
-About six months later, on a dark winter's evening, we received a phonecall. It was a man who needed to sell a house on one of those roads. He and his brothers had been born and brought up there by their parents: Mark and Faith. But by now, his parents were no longer with us, and he and his brothers were selling the home.
+About six months later, on a dark winter's evening, we received a phonecall. It was a man who needed to sell a house on one of those roads. He and his brothers had been born and brought up there by their parents: Luke and Grace. (These aren't their real names.) But by now, his parents were no longer with us, and he and his brothers were selling the home.
 
-Lisette and I have been part of [St Stephen's church in Twickenham for many years](https://www.st-stephens.org.uk/). We came to learn that Mark and Faith had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. 
+Lisette and I have been part of [St Stephen's church in Twickenham for many years](https://www.st-stephens.org.uk/). We came to learn that Luke and Grace had met in the youth group of St Stephen's, probably in the late 1950s / early 1960s. Later they married, and bought the house that is now our home. 
 
-I believe that there were higher offers on the house than Lisette's and mine. Professional property developers were in the mix. However, Mark and Faith's sons liked the idea of their home remaining a family home. Our family reminded them of theirs; two parents and boys, part of St Stephen's. So they turned down the professional developers and the home that had been theirs became ours. This was our good fortune.
+I believe that there were higher offers on the house than Lisette's and mine. Professional property developers were in the mix. However, Luke and Grace's sons liked the idea of their home remaining a family home. Our family reminded them of theirs; two parents and boys, part of St Stephen's. So they turned down the professional developers and the home that had been theirs became ours. This was our good fortune.
 
 Why have I told you all this? I think because I've found myself spending more time in my home than I'd ever expected to, post COVID. I'm mostly just here, and so I think about here more than I otherwise might. There is another reason. I've found myself reflecting that this house has been full of love for many years. Before we even arrived. 
 
-Soon after moving in, we found a card nestled on top of a cupboard. It was addressed to Mark, from Faith. It was a loving message sent from a wife to a husband. By the looks of it, it had been written many years ago.
+Soon after moving in, we found a card nestled on top of a cupboard. It was addressed to Luke, from Grace. It was a loving message sent from a wife to a husband. By the looks of it, it had been written many years ago.
 
-I never knew Faith, but it's clear she loved her husband. In turn, I have felt love and support from my wife, Lisette, throughout this difficult time. When we married we promised "in sickness and in health". It was not something I dwelt upon at the time. Because I was never going to be ill. Obviously. 
+I never knew Grace, but it's clear she loved her husband. In turn, I have felt love and support from my wife, Lisette, throughout this difficult time. When we married we promised "in sickness and in health". It was not something I dwelt upon at the time. Because I was never going to be ill. Obviously. 
 
 Lisette has certainly honoured her vows. I am blessed. Very blessed. Not everyone has a Lisette. I'm so fortunate that I do. This would be much harder without her.
 
