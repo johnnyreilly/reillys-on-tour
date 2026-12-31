@@ -10,7 +10,7 @@ slug: gratitude
 
 It has been a year. Quite a year. Hand on heart, not my fave. When I last wrote, I was not cheery. Treatment is tough. I'm happy to say I'm doing a little better now. I have ceased chemotherapy. Not so much for the fun "it is finished!" reason. Alas not. No, I'm currently in the run up to my next operation. 
 
-![An image a Croquembouche that is listing to the side much like the Leaning Tower of Pisa with the title of the post written to the side. Why? The image represents a memory for which I am grateful.](./title-image.jpg)
+![An image of a Croquembouche that is listing to the side much like the Leaning Tower of Pisa with the title of the post written to the side. Why? The image represents a memory for which I am grateful.](./title-image.jpg)
 
 {/* truncate */}
 
@@ -26,7 +26,7 @@ I recently had scans to see how the treatment was going. A CT scan and a PET-CT 
 
 When they'd seen me in July (after my first 6 rounds of chemotherapy) the tumour in my colon was about 3cm. It was measuring 4cm in the latest scan. Bigger. Bugger. The good news was there was no sign the cancer had spread. Good. 
 
-Now it's worth saying that there's a good amount of inference and drawing of conclusions with these scans. It's also worth saying that I had a two month break in treatment over summer when they did the operation to remove the tumour from my lung. The doctor mentioned it's possible that the tumour made hay in that period and in the subsequent treatment it may be being tamped back down again. But we just don't know.
+Now it's worth saying that there's a good amount of inference and drawing of conclusions with these scans. As well, I had a two month break in treatment over summer when they did the operation to remove the tumour from my lung. The doctor mentioned it's possible that the tumour made hay in that period and in the subsequent treatment it may be being tamped back down again. But we just don't know.
 
 I hadn't been expecting such medium news. Last time I got news it had been so hopeful. I wasn't primed for this and it made me really quite sad. With the benefit of a little distance, I can manage more perspective. I'm still going to have the operation to remove the tumour in January. That's happening.
 
@@ -34,7 +34,7 @@ Maybe the cancer is somewhat "active" right now. Let's see how active it manages
 
 I'm probably going to have more chemotherapy after the operation. A "mop-up" - that's what they call it. The idea being that after they've got the big offender out, there might be some leftovers floating around the system in need of nuking. I must cherish my time off before I become a battleground once more.
 
-I don't know about you, but this Christmas and New Year I've been looking forward to tasting things again, and having the skin on my hands and feet cease to split open and bleed at a moments notice. Simple pleasures.
+I don't know about you, but this Christmas and New Year I've been looking forward to tasting things again, and having the skin on my hands and feet cease to split open and bleed at a moment's notice. Simple pleasures.
 
 ## Our House
 
