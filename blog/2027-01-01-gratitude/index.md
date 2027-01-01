@@ -44,7 +44,7 @@ How we came to live here is notable. Well, I think it is. Before that, we'd live
 
 When it came to moving, we didn't want to move away. So we set about searching for somewhere in Twickenham that was bigger than our old cottage, that we could also afford.
 
-It turned out that was a big ask. After about six months of searching, we hadn't really found anything. Lisette had spotted a couple of roads near us that she liked, upon which no houses ever seemed to come up for sale. Lisette had an idea. Why not leaflet the street? If nothing else it would fill another lockdown afternoon. (At this point in lockdown, the novelty of Joe Wicks COVID-19 workouts had worn thin.) 
+It turned out that was a big ask. After about six months of searching, we hadn't really found anything. Lisette had spotted a couple of roads near us that she liked, upon which no houses ever seemed to come up for sale. Lisette had an idea. Why not leaflet the streets? If nothing else it would fill another lockdown afternoon. (At this point in lockdown, the novelty of Joe Wicks COVID-19 workouts had worn thin.) 
 
 So that's what we did. We leafleted the streets with flyers Lisette had made, that introduced us and said "if you're moving, maybe give us a call?"
 
@@ -98,7 +98,7 @@ Afterwards we went to my sister's house and spent the day with her family, my ow
 
 I've come to the conclusion that a life well lived is about connection.  Connection to family. Connection to friends and neighbours. Connection to God. Connection to nature. Connection to the wonderful world we live in. The support we give to each other matters; we need one another. 
 
-If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe we had a chat. Maybe you drove me to hospital. You did something for me. You didn't have to. Whatever it was, I'm grateful. Thank you.
+If you're reading this, you've probably supported me in some way this year. Maybe you sent me a message. Maybe we had a chat. Maybe you drove me to hospital. You did something that helped me. You didn't have to. Whatever it was, I'm grateful. Thank you.
 
 These are the things that have made a difference to me, and to my family. These are the things that demonstrate that the world we live in is full of good and kind people. That is you, by the way. Please see yourself in this description. I've been shown that life is worthwhile, even when it isn't easy. 
 
