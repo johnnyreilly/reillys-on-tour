@@ -168,7 +168,7 @@ const config: Config = {
             xslt: true,
           },
           postsPerPage: 7,
-          blogSidebarCount: 7,
+          blogSidebarCount: 8,
           path: './blog',
           routeBasePath: '/',
           // Please change this to your repo.
